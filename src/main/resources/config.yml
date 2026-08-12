@@ -1,0 +1,39 @@
+crystal-pvp:
+  disabled: false
+
+mace:
+  no-enchant: false
+
+villager-trading:
+  disabled: false
+
+ender-pearl:
+  cooldown-seconds: 0
+
+features:
+  phantom-spawn:
+    disabled: false
+  weather-change:
+    disabled: false
+  sleeping:
+    disabled: false
+  hunger:
+    disabled: false
+  elytra-flight:
+    disabled: false
+  fire-spread:
+    disabled: false
+  enderman-griefing:
+    disabled: false
+  creeper-block-damage:
+    disabled: false
+  tnt-block-damage:
+    disabled: false
+  portal-creation:
+    disabled: false
+
+end-dimension:
+  disabled: false
+
+nether-dimension:
+  disabled: false

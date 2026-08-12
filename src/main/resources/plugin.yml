@@ -1,0 +1,25 @@
+name: ServerGuard
+version: 1.5.0
+main: com.serverguard.ServerGuard
+api-version: '1.21'
+author: emgod
+description: Removes crystal PvP, blocks mace enchanting, disables villager trading, adds an ender pearl cooldown, and toggles other vanilla features.
+
+commands:
+  serverguard:
+    description: Manage ServerGuard rules
+    usage: /serverguard reload|list|set <rule> <on|off|seconds>
+
+permissions:
+  serverguard.admin:
+    description: Full ServerGuard administration
+    default: op
+    children:
+      serverguard.reload: true
+      serverguard.allowrulechanging: true
+  serverguard.reload:
+    description: Allows reloading the ServerGuard configuration
+    default: op
+  serverguard.allowrulechanging:
+    description: Allows enabling or disabling ServerGuard rules at runtime
+    default: op
